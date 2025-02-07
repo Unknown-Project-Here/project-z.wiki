@@ -1,4 +1,10 @@
-# Laravel Roles & Permissions System
+# Roles & Permissions System
+
+## Usage
+
+1. Ensure existence of permission in App\Enums\ProjectPermission and that it is mapped to the role (App\Enums\ProjectRole).
+2. Create the relevant policy and [ensure it is registered](https://laravel.com/docs/11.x/authorization#creating-policies)
+2. Use [User-model based authorization of actions](https://laravel.com/docs/11.x/authorization#via-the-user-model)
 
 ## Core Components
 
